@@ -32,7 +32,7 @@ Challenge yourself by implementing line following with obstacle detection at the
 ### [Exercise 10 - Pixycam](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-10)
 Introducing the Pixycam usage and set up
 
-### [Exercise 11 - Integrate Pixycam onto robot using ICSP protocol(Recommended Methodology)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-11)
+### [Exercise 11 - Integrate Pixycam onto robot using ICSP protocol (Recommended Methodology)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-11)
 Connecting Pixycam to your Smorphi<sup> 2</sup> as a sensor
 
 ### [Exercise 12 - Integrate Pixycam onto robot using I2C protocol](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-12)
