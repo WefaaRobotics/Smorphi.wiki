@@ -29,7 +29,7 @@ Set up and use C++ code to control your Smorphi kit's temperature sensor for var
 ### [Exercise 9 - Sound sensor (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-9)
 Set up and use Blockly to control your Smorphi kit's sound sensors for various activities and purposes
 
-### [Exercise 10 - Sound sensor](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-10)
+### [Exercise 10 - Sound sensor (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-10)
 Set up and use C++ code to control your Smorphi kit's sound sensors for various activities and purposes
 
 ### [Exercise 11 - Infrared (IR) for obstacle detection (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-11)
