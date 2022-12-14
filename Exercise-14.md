@@ -1,18 +1,22 @@
 ## Items needed:
-* An assembled Smorphi <sup>2</sup> robot
+* An assembled Smorphi mini / Smorphi <sup> 2</sup> robot
 * Wefaa InfraRed (IR) sensor
 * A computer
-* A USB to USB-c cable
+* A USB to USB-C cable
 * Internet connection
-* Cardboard sheets or Vanguard paper (you can reuse these from the previous experiment)<
+* Black tape
 ## Objectives of exercise:
-1. Experiment with maze with added element of shape change
+1. Learn about another use of IR sensor
+2. Using an IR sensor, make Smorphi follow a line drawn on the ground
 
 <br />
 
 Steps | Description
 -- | --
-1 | [Template of a maze to build]<br /><br />For this exercise, install back the other 3 modules of your robot.<br /><br /> First, make sure you have installed an IR sensor at the front of Smorphi. Make sure the IR sensor has been switched to obstacle detection mode. Then, with some pieces of paper and cardboard, build the maze shown below. Make sure the paper and cardboard are high enough to be detected by the IR sensor. For the width of the maze, follow the maze template arrangement below.<br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/11/11.1.PNG)<br /><br />The box indicates the width of the path. One box = width of 1 Smorphi module<br /><br />
-2 | By analysing the maze, you can first program your Smorphi to navigate through the maze. You should try as much as possible to use shape-changing to help navigate through.<br /><br />If you are struggling to figure out the code, you can try this: First code out all the functions, think of a way you can integrate the pixycam to help you in solving the maze. Afterward, try using the conditionals and loops that you have learned to get your Smorphi to complete the maze.<br /><br />What is the least number of lines of code you are able to get your program down to? Challenge yourself!<br /><br /> Once you are done, you can compare your solutions [here](https://github.com/WefaaRobotics/Smorphi/tree/main/exercise/exercise_14/Shape_Changer_Maze_Solver). Note: The code is split into 3 files with the Shape_Changer_Maze_Solver.ino being the main file.
-3 | [Unleash your creativity]<br /><br />Design your own maze to try out more variations of shape-changing to navigate through mazes<br /><br />
-4 | [Extra Credit]<br /><br />If you have to use sensors and shape-changing to get out of the maze, what would your plan be? Propose some sensors and write down some pseudo code to justify your idea.<br /><br />
+1 | [Alternate uses of IR sensors]<br /><br />Not only can IR sensors detect obstacles, as we have done in the previous exercise, IR sensors are also able to be programmed to allow robots to follow a line. IR sensors are able to pick up reflected infrared radiation on surfaces, which in this case is your floor and, based on its intensity, determines the reflectivity of the surface in question. Light-coloured surfaces will reflect more light than dark surfaces, resulting in their appearing brighter to the sensor. This allows the sensor to detect a dark line on a pale surface, or a pale line on a dark surface.<br /><br />
+2 | [Diagram of IR Sensor recap]<br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/8/8.1.PNG)<br /><br />These 2 downward facing diodes are the ones that will differentiate between the line and the floor.<br /><br />
+3 | [Mounting the IR sensor]<br><br/> Then, install 2 IR sensors to the front bottom plate of your Smorphi.<br></br>Make sure your IR sensor switch is flipped up to use the downward facing transistor and receiver for line following.<br></br> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/8/image%201.3.png)<br></br> Refer to the assembly manual on how to mount the IR sensor to the robot.
+4 | [Setting up the line following course]<br /><br />Set up the line for the following course as below using your black tape:<br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/8/8.2.PNG)<br /><br /> 
+5 | [Fine Tuning the IR sensor]<br><br/> Place your Smorphi on the floor with the line set up. The IR sensor can be tuned by rotating the Trimpot. We want the IR sensor to light up when it is over the floor and not light up when it is over the black line. If this is achieved, the IR sensor is tuned properly. <br /><br /> 
+6 | [Get the robot to do line following]<br /><br />Now let’s get your Smorphi to follow the line. <br /><br /> First think of the logic that you would require for your Smorphi to remain following the line. What are the checks and balances that should be put in place for Smorphi to remain following the line? How should Smorphi react when its IR sensor is over the line? What about when the IR sensor is not over the line? As you are figuring out the answers to the above questions, keep implementing that logic and testing out your code on the line.<br /><br />Adjust and fine tune your code until your Smorphi can successfully complete the line!<br /><br />Extra credit: <ul><li>How fast can your Smorphi complete the line? Try to optimse your Smorphi speed and accuracy </li><li>Can you make up another course and let your Smorphi follow it? </li><li> Will your Smorphi be able to tackle sharp corners?</li><li> Will Smorphi have a better performance with the inclusion of a third IR sensor?</li></ul><br /> Once you are done, you can compare your solutions [here](https://github.com/WefaaRobotics/Smorphi/blob/main/exercise/exercise_8/exercise_8.ino) and compare performance!
+7 | [Challenge yourself]<br /><br />Are you able to do line following with 1 IR sensor only?<br /><br />

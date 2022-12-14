@@ -1,21 +1,21 @@
 
 ## Items needed:
-* An assembled Smorphi <sup>2</sup> robot
-* Pixycam set (can all be found in the PixyCam box)
+* An assembled Smorphi mini / Smorphi <sup>2</sup> robot
+* Wefaa sound sensor
 * A computer
+* A USB to USB-C cable
 * Internet connection
 ## Objectives of exercise:
-1. Learn what is a pixycam
-2. Learn how to set up a pixycam
-3. Learn about the possible application of a pixycam
-4. Broder perspective of Pixycam application (link to CV, ML, AI)
+1. Learn about the use of sound sensor
+2. Explore the different components on the sound sensor board
+3. Implement an application of a sound sensor
 
 <br />
 
 Steps | Description
 -- | --
-1 | [Introduce the pixycam]<br /><br />Pixy is a fast vision sensor for DIY robotics and similar applications. You can teach Pixy an object just by pressing a button. It’s capable of tracking hundreds of objects simultaneously and only provides the data you are interested in. like colour orientation etc. Pixy comes with a cable to plug in to Arduino, so you can quickly get started, and has a multitude of ways to talk to other devices. https://pixycam.com/pixy-cmucam5/<br /><br />
-2 | [How to set up the pixycam]<br /><br />To quickly understand the functionalities of the pixycam, let’s download the PixyMon software which allow s you to configure your PixyCam. https://pixycam.com/downloads-pixy2/ <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/12/12.1.png)<br /><br />Download the correct version for your computer’s operation system. Follow the installation software to install PixyMon.<br /><br />
-3 | [Link the Pixycam to your computer]<br /><br />Once the installation procedure of the software is complete, we can now connect the Pixycam to our PC. On the back side of the Pixycam a Mini-USB type connector can be found. Get the suitable cable from the Pixycam box, and then connect the Pixycam to your computer. <br /><br /> Once your Pixycam is connected successfully, you should be able to see the video stream from your Pixycam on the PixyMon.<br /><br />
-4 | [Exercise, inbuilt colour detection]<br /><br />Let’s make Pixy learn the object to detect. The device will recognize the item depending on its colour, thus it is important that the object you choose is of a single colour. Choose any object you like. Place the object to detect before the camera lens, then from the Action menu, select “Set Signature 1…”.<br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/12/12.2.png)<br /><br /> Once this has been done, highlight the body of the object on the PixyMon videofeed, by keeping the left mouse button pressed and drag it across the area of colour you want. By releasing the mouse button, the video camera will memorize the item’s colour.<br /><br />Now, if you move the Pixycam around in your environment, you should be able to see that, on your PixyMon screen, there will be boxes that are labelled S=1 recognising similar colours to what you have indicated. For example, if you have used a red item to set the colour, the Pixycam will now recognise red coloured objects and surround them with a box labelled S=1.<br /><br />
-5 | [Further exploration]<br /><br />There is a lot more things you can do with the Pixycam and one of it is improving its object detection accuracy. You can find out more about this here: https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:some_tips_on_generating_color_signatures_2 <br /><br />There are also some other functions the Pixycam can do which you can see under the Program tab. <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/12/12.3.png)<br /><br />You can perform a quick google search to find out what the other functions does and try them out!
+1 | [What is a sound sensor]<br><br />Sound sensors are typically microphones which are the ears of the robot allowing it to perceive sound. They sense sound from the surroundings and convert it into a voltage which is then sent to the control system for further processing. <br /><br />A great application of sound sensors is voice recognition. This would come in handy in scenarios where you might need to control a robot but your hands are tied up. One great example of this is in the surgery room, where a robot can assist a surgeon with an operation. The surgeon might have both hands full, but could still communicate with the robot using his or her voice.<br /><br /> Sound sensors can also be used in robotics as a means of vibration detection. The sound sensor provided in your kit acts more like a vibration detector, and is able to react to sounds detected as per your code.<br /><br />
+2 | [Smorphi's sound sensor]<br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/6/6.1.PNG)<br /><br />
+3 | [Example code for the sound sensor]<br><br />To aid in your learning, we have already provided you with a sample sound sensor code. You can find it under [testing code -> sensors -> Sound_Sensor](https://github.com/WefaaRobotics/Smorphi/blob/main/Smorphi2/Testing_code/sensors/Sound_Sensor/sketch_sep25a/sketch_sep25a.ino), and access it through the Arduino IDE.<br /><br />Try to read through the sample code to understand how it works. If you run the sample sound sensor attached to the Master board, you will be able to use the sound sensor to detect the surrounding sounds. Do remember to use your rotary tool(Trimpot) to adjust the sensitivity of your sound sensor as per need.<br /><br />
+4 | [Activity]<br><br />Your task now is to make the robot move forward when it detects sound. You can implement your code in whatever way you like.<br /><br /> Once you are done, you can compare your solutions [here](https://github.com/WefaaRobotics/Smorphi/blob/main/exercise/exercise_6/exercise_6.ino) <br></br>
+5 | [Further Exploration] <br><br/> Other than this task, think of different scenarios where a sound sensor will be important and how should your Smorphi react to sound in those scenarios?<br /><br />
