@@ -65,7 +65,7 @@ Code your Smorphi using C++ to allow it to navigate through a simple maze
 ### [Exercise 21 - Maze with shape change (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21)
 Use Blockly to navigate Smorphi through a slightly more complicated maze with varying widths that require shape change
 
-### [Exercise 22 - Maze with shape change (C++ / Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22)
+### [Exercise 22 - Maze with shape change (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22)
 Use C++ to navigate Smorphi through a slightly more complicated maze with varying widths that require shape change
 
 ### [Exercise 23 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-23) 
