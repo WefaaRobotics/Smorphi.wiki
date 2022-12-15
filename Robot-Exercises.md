@@ -1,4 +1,4 @@
-There are up to 15 exercises here that accompany your Smorphi mini and Smorphi<sup> 2</sup> kits.
+There are up to 21 exercises here that accompany your Smorphi mini and Smorphi<sup> 2</sup> kits.
 For owners of a Smorphi, you can safely and easily follow the exercises up til exercise 7. From exercise 8 onwards, there may be some tasks you will not be able to complete due to the required sensors or parts not being included in your kit. Do note that Smorphi mini follows the exercises up til exercise 9.
 
 ## List of Robot exercises:
@@ -6,7 +6,7 @@ For owners of a Smorphi, you can safely and easily follow the exercises up til e
 Assemble your robot and link your robot to its control app for a quick start.
 
 ### [Exercise 2 - Setting up your Smorphi for coding](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-2)
-Learn about the various coding software and how to set them up which you will need to customise your Smorphi to perform various tasks. 
+Learn about the various coding software and how to set them up which you will need to customise your Smorphi mini / Smorphi<sup> 2</sup> to perform various tasks. 
 
 ### [Exercise 3 - Documentation](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-3)
 Look through and understand how to read coding documentation, and explore the various functions provided.
@@ -21,22 +21,22 @@ Learn basic blockly coding structures, like variables, loops and conditionals.
 Learn basic Arduino coding structures, like variables, loops and conditionals.
 
 ### [Exercise 7 - Temperature sensor (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-7) 
-Set up and use Blockly to control your Smorphi kit's temperature sensor for various activities and purposes
+Set up and use Blockly to control your Smorphi mini / Smorphi<sup> 2</sup> kit's temperature sensor for various activities and purposes
 
 ### [Exercise 8 - Temperature sensor (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-8) 
-Set up and use C++ code to control your Smorphi kit's temperature sensor for various activities and purposes
+Set up and use C++ code to control your Smorphi mini / Smorphi<sup> 2</sup> kit's temperature sensor for various activities and purposes
 
 ### [Exercise 9 - Sound sensor (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-9)
-Set up and use Blockly to control your Smorphi kit's sound sensors for various activities and purposes
+Set up and use Blockly to control your Smorphi mini / Smorphi<sup> 2</sup> kit's sound sensors for various activities and purposes
 
 ### [Exercise 10 - Sound sensor (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-10)
-Set up and use C++ code to control your Smorphi kit's sound sensors for various activities and purposes
+Set up and use C++ code to control your Smorphi mini / Smorphi<sup> 2</sup> kit's sound sensors for various activities and purposes
 
 ### [Exercise 11 - Infrared (IR) for obstacle detection (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-11)
-Set up and use Blockly to control your Smorphi kit's IR sensors for various obstacle-detection purposes
+Set up and use Blockly to control your Smorphi mini / Smorphi<sup> 2</sup> kit's IR sensors for various obstacle-detection purposes
 
 ### [Exercise 12 - Infrared (IR) for obstacle detection (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-12)
-Set up and use C++ to control your Smorphi kit's IR sensors for various obstacle-detection purposes
+Set up and use C++ to control your Smorphi mini / Smorphi<sup> 2</sup> kit's IR sensors for various obstacle-detection purposes
 
 ### [Exercise 13 - Simple line following using 2 IR sensors](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-13)
 Code your Smorphi<sup> 2</sup> to follow a line on the ground utilising 2 IR sensors
@@ -48,25 +48,19 @@ Challenge yourself by implementing line following with obstacle detection at the
 Introducing the Pixycam usage and set up 
 
 ### [Exercise 16 - Integrate Pixycam onto robot using ICSP protocol (Recommended Methodology)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-16)
-Connecting Pixycam to your Smorphi<sup> 2</sup> as a sensor
+Connecting Pixycam to your Smorphi mini / Smorphi<sup> 2</sup> as a sensor
 
 ### [Exercise 17 - Integrate Pixycam onto robot using I2C protocol](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-17)
-Connecting Pixycam to your Smorphi<sup> 2</sup> as a sensor
+Connecting Pixycam to your Smorphi mini / Smorphi<sup> 2</sup> as a sensor
 
-### [Exercise 18 - Simple maze navigation (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-18)
-Code your Smorphi using Blockly to allow it to navigate through a simple maze
+### [Exercise 18 - Simple maze navigation](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-18)
+Code your Smorphi mini / Smorphi<sup> 2</sup> to navigate through a simple maze
 
-### [Exercise 19 - Simple maze navigation (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-19)
-Code your Smorphi using C++ to allow it to navigate through a simple maze
+### [Exercise 19 - Maze with shape change](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-19)
+Code your Smorphi<sup> 2</sup> to navigate through a slightly more complicated maze with varying widths that require shape change
 
-### [Exercise 20 - Maze with shape change (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20)
-Use Blockly to navigate Smorphi through a slightly more complicated maze with varying widths that require shape change
-
-### [Exercise 21 - Maze with shape change (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21)
-Use C++ to navigate Smorphi through a slightly more complicated maze with varying widths that require shape change
-
-### [Exercise 22 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22) 
+### [Exercise 20 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20) 
 Make your own app that you can use to control Smorphi
 
-### [Exercise 23 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-23)
+### [Exercise 21 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21)
 Code exploration exercise to understand the background functions in depth
