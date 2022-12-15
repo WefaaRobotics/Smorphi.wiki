@@ -1,23 +1,21 @@
 ## Items needed:
 * An assembled Smorphi mini / Smorphi<sup> 2</sup> robot
 * A computer
+* A USB to USB-C cable
 * Internet connection
 ## Objectives of exercise:
-1. Learn how to code in Java
-2. Learn to use Android Studios
-3. Self-exploration skills
-4. Make your own app to control the robot
-
-<br />
-We recommend this exercise for slightly more advanced learners and learners who wish to have a challenge. There will be a lot of self-exploration, but we will eventually develop a version that is more guided
+1. In depth going through of the Smorphi library
+2. Self-study exploration
+3. Build your own version of the Smorphi library
 
 <br />
 
 Steps | Description
--- | --
-1 | Now that you have been exposed to coding, we can try to make our own app for the Smorphi robot. Coding in Java would be the same logic as coding in Arduino. You can look through the Java portion code of our current app here: https://github.com/WefaaRobotics/Smorphi-App-Android/tree/main/SimpleBluetoothTerminal-final/app/src/main/java/de/kai_morich/smorphi_app The Java code is for the functions of the app, while the xml files controls how your app looks: https://github.com/WefaaRobotics/Smorphi-App-Android/tree/main/SimpleBluetoothTerminal-final/app/src/main/res/layout
-2 | In order to run the app on the Android Studio emulator, we have to download the files and Android Studio. <br>The application files can be downloaded here: https://github.com/WefaaRobotics/Smorphi-App-Android. <br>Android studio can be downloaded via this link: https://developer.android.com/studio. <br></br> 
-3 | After istalling Android Studio, we need to set up the environment. You can refer to this video from 3.12 to 18.52 for the set up of environment on Android Studio: https://youtu.be/fis26HvvDII?t=192 <br> (For better experience, we advise you to use tablet devices as your emulator) 
-4 | Now we can open the project on Android Studio to run it on the emulator. Open the file named "SimpleBluetooth Terminal-final" from where you downloaded the file. <br></br>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/15/15.1.png) <br></br> Once file is opened, click on the "run" button to run the app on the emulator <br></br> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/15/15.2.png)
-5 | We can simulate the app using our emulator on Android Studio. <br></br> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/15/android%20studio%20emulator.jpg)
-6 | Make and customise your own app from our code, or from writing your own code from scratch. You can change the Java files to change the functions in the app, or the xml files to change the appearance of the app.
+-- | -- 
+1 | This process is actually a rather long, multidisciplinary and multi-step process. We might break them down into easier digestable steps in the future. But for now, for advance learners and learners that wish to have a challenge, you can look through all the header files in our Smorphi library and then see how  you can optimise and write your own version of the library.
+2 | For Smorphi <sup> 2</sup> users, you can refer to the Smorphi <sup> 2</sup> library using this link: https://github.com/WefaaRobotics/Smorphi/blob/main/Smorphi2/ <br>For Smorphi mini users, you can refer to the Smorphi mini library using this link: https://github.com/WefaaRobotics/Smorphi/blob/main/Smorphi_mini/
+3 | In the library, you can see C Header Source File (.h) and C++ Source Files (.cpp).<br></br>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/16/16.1.png)
+4 | As you scroll throught the **smorphi.h / smorphi_mini.h** header file, you can see the various functions that can be called in your code for the Smorphi. <br></br> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/16/16.2.png) <br></br> Header files are meant to show the functions available in the library. Therefore, these functions are not defined in the file.
+5 | In order to know what is going on behind every function, we have to take a look at the .cpp files, specifically the **smorphi_test.cpp** file. You can see the code for the functions that are shown in the header file. <br></br>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/16/16.3.png) <br></br> To have a better understanding of what each function does, you can take a look at [Smorphi Code Documentation](https://github.com/WefaaRobotics/Smorphi/wiki/Smorphi-Code-Documentation)
+6 | Based on what you want Smorphi to do, you can create and add in your own functions to the .cpp files and .h files respectively.
+7 | For advanced learners, you can try to optimise with regards to size of library, speed of the library, etc.
