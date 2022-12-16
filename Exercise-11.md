@@ -3,7 +3,7 @@
 * An assembled Smorphi mini / Smorphi<sup> 2</sup> robot
 * Wefaa InfraRed (IR) sensor
 * A computer
-* A USB to USB-c cable
+* A USB to USB-C cable
 * Internet connection
 * Opaque items that can be used for obstacles
 ## Objectives of exercise:
