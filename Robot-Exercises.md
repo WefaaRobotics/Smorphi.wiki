@@ -58,7 +58,7 @@ Code your Smorphi mini / Smorphi <sup>2</sup> to navigater through a simple maze
 ### [Exercise 19 - Pixycam colour detection (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-19)
 Code your Smorphi<sup> 2</sup> to detect colours using Blockly
 
-### [Exercise 20 - Maze with shape change (C++/Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20)
+### [Exercise 20 - Maze with shape change (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20)
 Code your Smorphi<sup> 2</sup> to navigate through a slightly more complicated maze with varying widths that require shape change
 
 ### [Exercise 21 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21) 
