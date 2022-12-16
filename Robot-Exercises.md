@@ -47,19 +47,22 @@ Challenge yourself by implementing line following with obstacle detection at the
 Introducing the Pixycam usage and set up 
 
 ### [Exercise 16 - Integrate Pixycam onto robot using ICSP protocol (Recommended Methodology)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-16)
-Connecting Pixycam to your Smorphi mini / Smorphi<sup> 2</sup> as a sensor
+Connecting Pixycam to your Smorphi<sup> 2</sup> as a sensor
 
 ### [Exercise 17 - Integrate Pixycam onto robot using I2C protocol](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-17)
-Connecting Pixycam to your Smorphi mini / Smorphi<sup> 2</sup> as a sensor
+Connecting Pixycam to your Smorphi<sup> 2</sup> as a sensor
 
 ### [Exercise 18 - Simple maze navigation](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-18)
-Code your Smorphi mini / Smorphi<sup> 2</sup> to navigate through a simple maze
+Code your Smorphi mini / Smorphi <sup>2</sup> to navigater through a simple maze
 
-### [Exercise 19 - Maze with shape change](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-19)
+### [Exercise 19 - Pixycam colour detection (Blockly)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-19)
+Code your Smorphi<sup> 2</sup> to detect colours using Blockly
+
+### [Exercise 20 - Maze with shape change (C++/Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20)
 Code your Smorphi<sup> 2</sup> to navigate through a slightly more complicated maze with varying widths that require shape change
 
-### [Exercise 20 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-20) 
+### [Exercise 21 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21) 
 Make your own app that you can use to control Smorphi
 
-### [Exercise 21 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21)
+### [Exercise 22 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22)
 Code exploration exercise to understand the background functions in depth
