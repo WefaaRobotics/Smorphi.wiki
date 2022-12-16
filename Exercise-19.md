@@ -4,7 +4,7 @@
 * A computer
 * A USB to USB-C cable
 * Internet connection
-* Coloured paper
+* Coloured papers
 ## Objectives of exercise:
 1. Detect colours with the Pixycam
 
