@@ -25,6 +25,6 @@ Provides information on the electrical ratings for the masterboard.
 
 Provides test point data for users
 
-### [7. Troubleshoot](https://github.com/whyaxee/Smorphi/wiki/7.-Troubleshoot)
+### [7. Troubleshoot](https://github.com/WefaaRobotics/Smorphi/wiki/7.-Troubleshoot)
 
 Provides troubleshooting advice for common problems faced.
