@@ -21,7 +21,7 @@ Explains what each type of pin is used for and categorises each pin to their spe
 
 Provides information on the electrical ratings for the masterboard.
 
-### [6. Test Points](https://github.com/wWefaaRobotics/Smorphi/wiki/6.-Test-Points)
+### [6. Test Points](https://github.com/WefaaRobotics/Smorphi/wiki/6.-Test-Points)
 
 Provides test point data for users
 
