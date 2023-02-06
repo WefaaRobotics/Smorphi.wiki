@@ -1,7 +1,7 @@
 Click here to view/download Smorphi mini assembly guide
 
-[Link](https://github.com/WeefaaRobotics/Smorphi/blob/main/2022_11_01_Assembly_manual_smorphi_2unit.pdf)
+[Link](https://github.com/WefaaRobotics/Smorphi/blob/main/Smorphi%20Assembly%20Manual/2022_11_23_Assembly_manual_smorphi_mini.pdf)
 
 Click here to view/download Smorphi <sup>2</sup> assembly guide
 
-[Link](https://github.com/WeefaaRobotics/Smorphi/blob/main/2022_10_19_Assembly_manual_smorphi_4units.pdf)
+[Link](https://github.com/WefaaRobotics/Smorphi/blob/main/Smorphi%20Assembly%20Manual/2022_11_23_Assembly_manual_smorphi2.pdf)
