@@ -37,7 +37,7 @@ Set up and use Blockly to control your Smorphi mini / Smorphi<sup> 2</sup> kit's
 ### [Exercise 12 - Infrared (IR) for obstacle detection (C++ / Arduino)](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-12)
 Set up and use C++ to control your Smorphi mini / Smorphi<sup> 2</sup> kit's IR sensors for various obstacle-detection purposes
 
-### [Exercise 13 - Simple line following using 2 IR sensors](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-133)
+### [Exercise 13 - Simple line following using 2 IR sensors](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-13)
 Code your Smorphi<sup> 2</sup> to follow a line on the ground utilising 2 IR sensors
 
 ### [Exercise 14 - Line following and obstacle detection combine](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-144)
