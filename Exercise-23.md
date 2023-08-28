@@ -1,1 +1,14 @@
---
+## Items needed:
+* An assembled Smorphi <sup>2</sup> robot
+* A computer or laptop
+* A USB to USB-C cable
+* Stable Internet connection
+
+## Objectives of exercise:
+1. To upload the compiled source code onto smorphi via wireless modes using WiFi through OTA(Over the Air) method
+
+<br />
+
+Steps | Description
+-- | --
+1 | We recommend downloading visual studio code to edit the C++ and .h files : </ul>https://code.visualstudio.com/download .<br /><br /> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/23/1.jpg)<br /><br  />
