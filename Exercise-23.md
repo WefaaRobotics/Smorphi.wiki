@@ -1,4 +1,4 @@
-``## Items needed:
+## Items needed:
 * An assembled Smorphi <sup>2</sup> robot
 * A computer or laptop
 * A USB to USB-C cable
