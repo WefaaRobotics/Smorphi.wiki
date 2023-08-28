@@ -12,4 +12,5 @@
 Steps | Description
 -- | --
 1 | We recommend downloading visual studio code to edit the C++ and .h files : </ul>https://code.visualstudio.com/download .<br /><br /> ![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/23/1.jpg)<br /><br  />
-2 | (For Windows)Go to This PC > Local Disk > Program Files(x86) > Arduino > libraries > OTA <br/><br/>(For MacOS) Go to Finder > Documents > Arduino > libraries > OTA<br/> There, you would find the file called OTA.h<br /><br />
+2 | (For Windows)Go to This PC > Local Disk > Program Files(x86) > Arduino > libraries > OTA <br/><br/>(For MacOS) Go to Finder > Documents > Arduino > libraries > OTA<br/><br/> There, you would find the file called OTA.h<br /><br />
+3 |  Right-click on the OTA.h file and then select “open with Visual Studio Code”<br><br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/23/2.png)<br/><br/>
