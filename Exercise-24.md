@@ -1,5 +1,6 @@
 ## Items needed:
 * A computer
+* An iOS / Android phone (for using Blynk IoT app)
 * Internet connection
 ## Objectives of exercise:
 1.  Learning about IoT / Blynk platform
