@@ -70,4 +70,7 @@ Code exploration exercise to understand the background functions in depth
 Setup and upload code to your smorphi robot using OTA method
 
 ### [Exercise 24 - Introduction to IoT(Internet of Things) / Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-24)
-Learn about IoT and Blynk platform   
+Learn about IoT and Blynk platform
+
+### [Exercise 25 - Setting up Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-25)
+Learn to setup Blynk platform and connect Smorphi masterboard to the Blynk cloud and Blynk app  
