@@ -2,7 +2,7 @@
 * A computer
 * Internet connection
 ## Objectives of exercise:
-1.  Learning about what BLynk/IoT is.
+1.  Learning about what Blynk/IoT is.
 <br />
 
 Steps | Description
