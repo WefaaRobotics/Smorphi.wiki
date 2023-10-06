@@ -11,5 +11,5 @@
 
 Steps | Description
 -- | --
-1 | First, please download the Blynk app. <br /><br /> [from here](https://blynk.io/) <br /><br /> After downloading, do create an account for Blynk<br/><br/>
+1 | First, please download the Blynk app. [from here](https://blynk.io/) <br /><br /> After downloading, do create an account for Blynk<br/><br/>
 2 | After creating an account, you will see some icons in the bottom left corner. To connect the master board to Blynk, press on the circle icon and then click on ‘Quickstart’<br /><br/>
