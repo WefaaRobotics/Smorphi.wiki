@@ -1,1 +1,10 @@
---
+## Items needed:
+* A computer
+* Internet connection
+## Objectives of exercise:
+1.  Learning about what BLynk/IoT is.
+<br />
+
+Steps | Description
+-- | --
+1|IoT stands for the "Internet of Things." It is a network of physical objects or "things" embedded with sensors, software, and other technologies that enable them to connect and exchange data over the internet. These objects refer to everyday devices or specialized industrial machines. The main idea behind IoT is to interconnect these devices to collect and share data, which can then be analyzed and utilized for various purposes. <br /><br />The IoT ecosystem is continuously expanding, with more devices and applications being developed to improve various aspects of our lives and industries. However, as the number of connected devices grows, ensured security, privacy, and interoperability remains a significant challenge for the IoT industry.<br /><br />
