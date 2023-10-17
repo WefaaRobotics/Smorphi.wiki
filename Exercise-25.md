@@ -4,7 +4,7 @@
 * Internet connection
 * Wefaa Smorphi Masterboard
 ## Objectives of exercise:
-1.  Learn about how to use Blynk and Smorphi MasterBoard together
+1.  Learn about how to use Blynk and Smorphi Masterboard together
 2. Learn how to get data Blynk wirelessly
 3. Learn how to control with Blynk wirelessly
 <br />
