@@ -13,5 +13,5 @@ Steps | Description
 -- | --
 1 | First, please download the Blynk app. [from here](https://blynk.io/) <br /><br /> After downloading, do create an account for Blynk<br/><br/>
 2 | After creating an account, you will see some icons in the bottom left corner. To connect the master board to Blynk, press on the circle icon and then click on ‘Quickstart’<br/><br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/25/1.png)<br/><br/>
-3 | First, choose the hardware you would be using(in this case, esp32). Secondly, After establishing wifi connectivity, click on Arduino. Follow this video to understand initial setup better.<br><br/> [tutorial video on how to connect your device to Blynk](https://www.youtube.com/watch?v=Vo_lRov2MrI&list=PLFepjo7TI_AFu8UiU9y_FZM4JK8uA4Z54&index=2)<br/><br/>
+3 | First, choose the hardware you would be using(in this case, esp32). Secondly, After establishing wifi connectivity, click on Arduino. Follow this video to understand initial setup better.<br><br/> [Blynk video tutorial](https://www.youtube.com/watch?v=Vo_lRov2MrI&list=PLFepjo7TI_AFu8UiU9y_FZM4JK8uA4Z54&index=2)<br/><br/>
 4 | Now, go to Arduino. Press on Tools and click on Manage Libraries. <br /><br />
