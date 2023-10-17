@@ -15,6 +15,5 @@ Steps | Description
 2 | After creating an account, you will see some icons in the bottom left corner. To connect the master board to Blynk, press on the circle icon and then click on ‘Quickstart’<br/><br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/25/1.png)<br/><br/>
 3 | First, choose the hardware you would be using(in this case, esp32). Secondly, After establishing wifi connectivity, click on Arduino. Follow this video to understand initial setup better.<br><br/> [Blynk video tutorial](https://www.youtube.com/watch?v=Vo_lRov2MrI&list=PLFepjo7TI_AFu8UiU9y_FZM4JK8uA4Z54&index=2)<br/><br/>
 4 | Now, go to Arduino. Press on Tools and click on Manage Libraries. <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/25/2.png)<br/>Search for Blynk and install the latest version.<br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/25/3.png)<br/><br/>
-5 | Now, you can go back to Blynk and enter your Wifi Credentials into Blynk. <br /><br />
-After, you can copy the code and paste it into the Arduino. Then, upload the code. Once it is uploaded, the device will be connected and you can see the uptime in Blynk.<br />
+5 | Now, you can go back to Blynk and enter your Wifi Credentials into Blynk. <br /><br />After, you can copy the code and paste it into the Arduino. Then, upload the code. Once it is uploaded, the device will be connected and you can see the uptime in Blynk.<br />
 
