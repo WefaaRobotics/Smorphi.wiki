@@ -2,7 +2,7 @@
 * Computer
 * A USB to USB-C cable
 * Internet connection
-* An assembled Smorphi mini /Smorphi 2 robot
+* An assembled Smorphi mini /Smorphi <sup>2</sup> robot
 * Blynk account
 ## Objectives of exercise:
 1. Learn about Blynk 
