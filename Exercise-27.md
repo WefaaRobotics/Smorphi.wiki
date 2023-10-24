@@ -11,4 +11,5 @@
 
 Steps | Description
 -- | --
-1 | Firstly, go to your Blynk website and click “Quickstart Template”. <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/1.png)
+1 | Firstly, go to your Blynk website and click “Quickstart Template”. <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/1.png)<br/><br/>
+2 | Next, go to “Datastreams” and click on the “edit” button.<br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/2.png)<br/>Then, click on “New Datastream” and choose Virtual Pin.<br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/3.png)<br/><br/>Change the virtual pin number and Data Type to string.<br/>![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/4.png)<br/><br/>
