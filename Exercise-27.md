@@ -5,5 +5,5 @@
 * An assembled Smorphi mini /Smorphi 2 robot
 * Blynk account
 ## Objectives of exercise:
-1.Learn about Blynk <br/>2.Learn how to control Smorphi using Blynk
+1.Learn about Blynk<br/>2.Learn how to control Smorphi using Blynk
 <br />
