@@ -8,5 +8,5 @@
 1. Learn about Blynk<br/>2. Learn how to control Smorphi using Blynk<br />
 
 Steps | Description
--- | –-
-1 | Firstly, go to your Blynk website and click “Quickstart Template”. <br /><br />![](https://github.com/WefaaRobotics/Smorphi-Wiki/blob/main/Robot%20exercises%20images/27/1.png)<br/><br/>
+-- | --
+1 | [Template of a maze to build] <br /><br/> For this exercise, for ease of movement, let's put your Smorphi into its ‘O’ shape configuration.<br /><br/>
