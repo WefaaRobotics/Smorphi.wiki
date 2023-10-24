@@ -77,3 +77,6 @@ Learn to setup Blynk platform and integrate Smorphi masterboard with the Blynk c
 
 ### [Exercise 26 - Smorphi control using Blynk Buttons](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-26)
 Control Smorphi robot using buttons on Blynk platform interface
+
+### [Exercise 27 - Smorphi control using Blynk Joystick](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-27)
+Control Smorphi robot using joystick on Blynk platform interface
