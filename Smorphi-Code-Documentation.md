@@ -2,7 +2,10 @@
 
 ## Initializing the Robot
 **BeginSmorphi();**\
-Initialise start-up sequence of Smorphi, incl. Motor drivers, IO Expander, Interrupt Pins. 
+Initialise start-up sequence of Smorphi robot, incl. Motor drivers, IO Expander, Interrupt Pins. 
+
+**BeginSmorphi_single();**\
+Initialise start-up sequence of Smorphi Single robot, incl. Motor drivers, IO Expander, Interrupt Pins. 
 
 ## Velocity Handler
 **sm_velocity_handler(float sm_req_linear_speed_x, float sm_req_linear_speed_y, float sm_req_angular_speed);**\
@@ -78,7 +81,10 @@ Allows you to lock/unlock a specific solenoid. Choose which solenoid to unlock b
 
 ## Stop Smorphi
 **stopSmorphi();**\
-Stop Smorphi’s movements
+Stop Smorphi2’s movements
+
+**stopSmorphi_single();**\
+Stop Smorphi single's movements
 
 ## Reset lv
 **sm_reset_M1();**\
