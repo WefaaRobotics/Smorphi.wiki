@@ -14,7 +14,7 @@ Build your robot using our Assembly Manual now!
 
 # Smorphi App
 
-Please download the app from our [Smorphi App Github](https://github.com/WefaaRobotics/Smorphi-App-Android/tree/main/SimpleBluetoothTerminal-final/app/release) or the [Google Play Store](https://play.google.com/store/apps/details?id=de.kai_morich.smorphi_app)
+Please download the app from our [Smorphi App Github](https://github.com/WefaaRobotics/Smorphi-App-Android/tree/main/SimpleBluetoothTerminal-final/app/release), the [Google Play Store](https://play.google.com/store/apps/details?id=de.kai_morich.smorphi_app) or the [App Store](https://apps.apple.com/sg/app/smorphi/id6482102114)
 
 # Robot exercises
 
