@@ -9,7 +9,7 @@ Build your robot using our Assembly Manual now!
 
 [Smorphi Mini Assembly Manual](https://github.com/WefaaRobotics/smorphi-assembly-manual/blob/main/Smorphi%20Assembly%20Manual/2022_11_23_Assembly_manual_smorphi_mini_latest.pdf)
 
-### Click the link below to view/download Smorphi <sup>2</sup> Assembly Manual
+### Click the link below to view/download Smorphi All model Assembly Manual
 [Smorphi All Model Assembly Manuals](https://github.com/WefaaRobotics/Smorphi/wiki/Smorphi-User-Manual)
 
 # Smorphi App
