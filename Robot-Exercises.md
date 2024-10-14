@@ -81,6 +81,6 @@ Control Smorphi robot using buttons on Blynk platform interface
 ### [Exercise 27 - Smorphi control using Blynk Joystick](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-27)
 Control Smorphi robot using joystick on Blynk platform interface
 
-### [Exercise 28 - Huskylens camera](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-28)
+### [Exercise 28 - Huskylens camera](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-29)
 Introducing the Huskylens camera usage and set up 
 
