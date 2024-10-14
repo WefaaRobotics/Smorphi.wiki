@@ -63,7 +63,7 @@ Code your Smorphi<sup> 2</sup> to navigate through a slightly more complicated m
 ### [Exercise 21 - Customise your app to control Smorphi](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-21) 
 Make your own app that you can use to control Smorphi
 
-### [Exercise 22 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22)
+### [Exercise 23 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-23)
 Code exploration exercise to understand the background functions in depth
 
 ### [Exercise 24 - OTA (Over The Air) code upload methodology](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-24)
