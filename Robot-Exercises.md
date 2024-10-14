@@ -66,7 +66,7 @@ Make your own app that you can use to control Smorphi
 ### [Exercise 22 - Make your own library](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-22)
 Code exploration exercise to understand the background functions in depth
 
-### [Exercise 23 - OTA (Over The Air) code upload methodology](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-23)
+### [Exercise 24 - OTA (Over The Air) code upload methodology](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-24)
 Setup and upload code to your smorphi robot using OTA method
 
 ### [Exercise 25 - Introduction to IoT(Internet of Things) / Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-25)
