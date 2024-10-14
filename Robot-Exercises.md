@@ -72,7 +72,7 @@ Setup and upload code to your smorphi robot using OTA method
 ### [Exercise 24 - Introduction to IoT(Internet of Things) / Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-24)
 Learn about IoT and Blynk platform
 
-### [Exercise 25 - Setting up Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-25)
+### [Exercise 26 - Setting up Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-26)
 Learn to setup Blynk platform and integrate Smorphi masterboard with the Blynk cloud and Blynk app 
 
 ### [Exercise 27 - Smorphi control using Blynk Buttons](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-27)
