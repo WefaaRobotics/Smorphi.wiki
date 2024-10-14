@@ -75,7 +75,7 @@ Learn about IoT and Blynk platform
 ### [Exercise 25 - Setting up Blynk platform](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-25)
 Learn to setup Blynk platform and integrate Smorphi masterboard with the Blynk cloud and Blynk app 
 
-### [Exercise 26 - Smorphi control using Blynk Buttons](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-26)
+### [Exercise 27 - Smorphi control using Blynk Buttons](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-27)
 Control Smorphi robot using buttons on Blynk platform interface
 
 ### [Exercise 28 - Smorphi control using Blynk Joystick](https://github.com/WefaaRobotics/Smorphi/wiki/Exercise-28)
